@@ -1,0 +1,1292 @@
+[   24422ms] [ERROR] %s is an async Client Component. Only Server Components can be async at the moment. This error is often caused by accidentally adding `'use client'` to a module that was originally written for the server. <AuthenticatePage> @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[   24427ms] [ERROR] A component was suspended by an uncached promise. Creating promises inside a Client Component or hook is not yet supported, except via a Suspense-compatible library or framework. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[   62611ms] [ERROR] ./app/authenticate/page.tsx:44:3
+Return statement is not allowed here
+   42 |     "w-full rounded-lg border border-neutral-200 bg-white px-3 py-2 text-sm text-neutral-900 placeholder:text-neutral-400 focus:border-neutral-400 focus:outline-none dark:border-neutral-7...
+   43 |
+>  44 |   return (
+      |   ^^^^^^^
+>  45 |     <div className="min-h-screen flex items-center justify-center bg-neutral-50 dark:bg-neutral-950">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  46 |       <div className="w-full max-w-sm rounded-xl border border-neutral-200 bg-white p-8 shadow-sm dark:border-neutral-800 dark:bg-neutral-900">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  47 |         <h1 className="mb-6 text-xl font-semibold text-neutral-900 dark:text-neutral-100">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  48 |           {isRegister ? "Create account" : "Sign in"}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  49 |         </h1>
+      | ^^^^^^^^^^^^^
+>  50 |         <form onSubmit={handleSubmit} className="space-y-4">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  51 |           {isRegister && (
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  52 |             <input
+      | ^^^^^^^^^^^^^^^^^^
+>  53 |               type="text"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  54 |               placeholder="Name"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  55 |               required
+      | ^^^^^^^^^^^^^^^^^^^^^^
+>  56 |               value={name}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  57 |               onChange={(e) => setName(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  58 |               className={inputClass}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  59 |             />
+      | ^^^^^^^^^^^^^^
+>  60 |           )}
+      | ^^^^^^^^^^^^
+>  61 |           <input
+      | ^^^^^^^^^^^^^^^^
+>  62 |             type="email"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^
+>  63 |             placeholder="Email"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  64 |             required
+      | ^^^^^^^^^^^^^^^^^^^^
+>  65 |             value={email}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  66 |             onChange={(e) => setEmail(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  67 |             className={inputClass}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  68 |           />
+      | ^^^^^^^^^^^^
+>  69 |           <input
+      | ^^^^^^^^^^^^^^^^
+>  70 |             type="password"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  71 |             placeholder="Password"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  72 |             required
+      | ^^^^^^^^^^^^^^^^^^^^
+>  73 |             value={password}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  74 |             onChange={(e) => setPassword(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  75 |             className={inputClass}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  76 |           />
+      | ^^^^^^^^^^^^
+>  77 |           {error && (
+      | ^^^^^^^^^^^^^^^^^^^^^
+>  78 |             <p role="alert" className="text-sm text-red-600 dark:text-red-400">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  79 |               {error}
+      | ^^^^^^^^^^^^^^^^^^^^^
+>  80 |             </p>
+      | ^^^^^^^^^^^^^^^^
+>  81 |           )}
+      | ^^^^^^^^^^^^
+>  82 |           <button
+      | ^^^^^^^^^^^^^^^^^
+>  83 |             type="submit"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  84 |             disabled={loading}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  85 |             className="w-full rounded-lg bg-neutral-900 px-4 py-2 text-sm font-medium text-white hover:bg-neutral-700 disabled:cursor-not-allowed disabled:opacity-50 transition-colors dar...
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  86 |           >
+      | ^^^^^^^^^^^
+>  87 |             {loading ? "Please wait…" : isRegister ? "Create account" : "Sign in"}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  88 |           </button>
+      | ^^^^^^^^^^^^^^^^^^^
+>  89 |         </form>
+      | ^^^^^^^^^^^^^^^
+>  90 |         <p className="mt-4 text-center text-sm text-neutral-500 dark:text-neutral-400">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  91 |           {isRegister ? (
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  92 |             <>
+      | ^^^^^^^^^^^^^^
+>  93 |               Already have an account?{" "}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  94 |               <a href="?mode=login" className="text-neutral-900 underline dark:text-neutral-200">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  95 |                 Sign in
+      | ^^^^^^^^^^^^^^^^^^^^^^^
+>  96 |               </a>
+      | ^^^^^^^^^^^^^^^^^^
+>  97 |             </>
+      | ^^^^^^^^^^^^^^^
+>  98 |           ) : (
+      | ^^^^^^^^^^^^^^^
+>  99 |             <>
+      | ^^^^^^^^^^^^^^
+> 100 |               No account?{" "}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 101 |               <a href="?mode=register" className="text-neutral-900 underline dark:text-neutral-200">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 102 |                 Create one
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 103 |               </a>
+      | ^^^^^^^^^^^^^^^^^^
+> 104 |             </>
+      | ^^^^^^^^^^^^^^^
+> 105 |           )}
+      | ^^^^^^^^^^^^
+> 106 |         </p>
+      | ^^^^^^^^^^^^
+> 107 |       </div>
+      | ^^^^^^^^^^^^
+> 108 |     </div>
+      | ^^^^^^^^^^
+> 109 |   );
+      | ^^^^
+  110 | }
+  111 |
+  112 | export default async function AuthenticatePage({
+
+Parsing ecmascript source code failed @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[   62683ms] [ERROR] ./app/authenticate/page.tsx:44:3
+Return statement is not allowed here
+   42 |     "w-full rounded-lg border border-neutral-200 bg-white px-3 py-2 text-sm text-neutral-900 placeholder:text-neutral-400 focus:border-neutral-400 focus:outline-none dark:border-neutral-7...
+   43 |
+>  44 |   return (
+      |   ^^^^^^^
+>  45 |     <div className="min-h-screen flex items-center justify-center bg-neutral-50 dark:bg-neutral-950">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  46 |       <div className="w-full max-w-sm rounded-xl border border-neutral-200 bg-white p-8 shadow-sm dark:border-neutral-800 dark:bg-neutral-900">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  47 |         <h1 className="mb-6 text-xl font-semibold text-neutral-900 dark:text-neutral-100">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  48 |           {isRegister ? "Create account" : "Sign in"}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  49 |         </h1>
+      | ^^^^^^^^^^^^^
+>  50 |         <form onSubmit={handleSubmit} className="space-y-4">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  51 |           {isRegister && (
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  52 |             <input
+      | ^^^^^^^^^^^^^^^^^^
+>  53 |               type="text"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  54 |               placeholder="Name"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  55 |               required
+      | ^^^^^^^^^^^^^^^^^^^^^^
+>  56 |               value={name}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  57 |               onChange={(e) => setName(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  58 |               className={inputClass}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  59 |             />
+      | ^^^^^^^^^^^^^^
+>  60 |           )}
+      | ^^^^^^^^^^^^
+>  61 |           <input
+      | ^^^^^^^^^^^^^^^^
+>  62 |             type="email"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^
+>  63 |             placeholder="Email"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  64 |             required
+      | ^^^^^^^^^^^^^^^^^^^^
+>  65 |             value={email}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  66 |             onChange={(e) => setEmail(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  67 |             className={inputClass}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  68 |           />
+      | ^^^^^^^^^^^^
+>  69 |           <input
+      | ^^^^^^^^^^^^^^^^
+>  70 |             type="password"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  71 |             placeholder="Password"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  72 |             required
+      | ^^^^^^^^^^^^^^^^^^^^
+>  73 |             value={password}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  74 |             onChange={(e) => setPassword(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  75 |             className={inputClass}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  76 |           />
+      | ^^^^^^^^^^^^
+>  77 |           {error && (
+      | ^^^^^^^^^^^^^^^^^^^^^
+>  78 |             <p role="alert" className="text-sm text-red-600 dark:text-red-400">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  79 |               {error}
+      | ^^^^^^^^^^^^^^^^^^^^^
+>  80 |             </p>
+      | ^^^^^^^^^^^^^^^^
+>  81 |           )}
+      | ^^^^^^^^^^^^
+>  82 |           <button
+      | ^^^^^^^^^^^^^^^^^
+>  83 |             type="submit"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  84 |             disabled={loading}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  85 |             className="w-full rounded-lg bg-neutral-900 px-4 py-2 text-sm font-medium text-white hover:bg-neutral-700 disabled:cursor-not-allowed disabled:opacity-50 transition-colors dar...
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  86 |           >
+      | ^^^^^^^^^^^
+>  87 |             {loading ? "Please wait…" : isRegister ? "Create account" : "Sign in"}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  88 |           </button>
+      | ^^^^^^^^^^^^^^^^^^^
+>  89 |         </form>
+      | ^^^^^^^^^^^^^^^
+>  90 |         <p className="mt-4 text-center text-sm text-neutral-500 dark:text-neutral-400">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  91 |           {isRegister ? (
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  92 |             <>
+      | ^^^^^^^^^^^^^^
+>  93 |               Already have an account?{" "}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  94 |               <a href="?mode=login" className="text-neutral-900 underline dark:text-neutral-200">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  95 |                 Sign in
+      | ^^^^^^^^^^^^^^^^^^^^^^^
+>  96 |               </a>
+      | ^^^^^^^^^^^^^^^^^^
+>  97 |             </>
+      | ^^^^^^^^^^^^^^^
+>  98 |           ) : (
+      | ^^^^^^^^^^^^^^^
+>  99 |             <>
+      | ^^^^^^^^^^^^^^
+> 100 |               No account?{" "}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 101 |               <a href="?mode=register" className="text-neutral-900 underline dark:text-neutral-200">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 102 |                 Create one
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 103 |               </a>
+      | ^^^^^^^^^^^^^^^^^^
+> 104 |             </>
+      | ^^^^^^^^^^^^^^^
+> 105 |           )}
+      | ^^^^^^^^^^^^
+> 106 |         </p>
+      | ^^^^^^^^^^^^
+> 107 |       </div>
+      | ^^^^^^^^^^^^
+> 108 |     </div>
+      | ^^^^^^^^^^
+> 109 |   );
+      | ^^^^
+  110 | }
+  111 |
+  112 | export default async function AuthenticatePage({
+
+Parsing ecmascript source code failed @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[   64709ms] [ERROR] ./app/authenticate/page.tsx:44:3
+Return statement is not allowed here
+   42 |     "w-full rounded-lg border border-neutral-200 bg-white px-3 py-2 text-sm text-neutral-900 placeholder:text-neutral-400 focus:border-neutral-400 focus:outline-none dark:border-neutral-7...
+   43 |
+>  44 |   return (
+      |   ^^^^^^^
+>  45 |     <div className="min-h-screen flex items-center justify-center bg-neutral-50 dark:bg-neutral-950">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  46 |       <div className="w-full max-w-sm rounded-xl border border-neutral-200 bg-white p-8 shadow-sm dark:border-neutral-800 dark:bg-neutral-900">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  47 |         <h1 className="mb-6 text-xl font-semibold text-neutral-900 dark:text-neutral-100">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  48 |           {isRegister ? "Create account" : "Sign in"}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  49 |         </h1>
+      | ^^^^^^^^^^^^^
+>  50 |         <form onSubmit={handleSubmit} className="space-y-4">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  51 |           {isRegister && (
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  52 |             <input
+      | ^^^^^^^^^^^^^^^^^^
+>  53 |               type="text"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  54 |               placeholder="Name"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  55 |               required
+      | ^^^^^^^^^^^^^^^^^^^^^^
+>  56 |               value={name}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  57 |               onChange={(e) => setName(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  58 |               className={inputClass}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  59 |             />
+      | ^^^^^^^^^^^^^^
+>  60 |           )}
+      | ^^^^^^^^^^^^
+>  61 |           <input
+      | ^^^^^^^^^^^^^^^^
+>  62 |             type="email"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^
+>  63 |             placeholder="Email"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  64 |             required
+      | ^^^^^^^^^^^^^^^^^^^^
+>  65 |             value={email}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  66 |             onChange={(e) => setEmail(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  67 |             className={inputClass}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  68 |           />
+      | ^^^^^^^^^^^^
+>  69 |           <input
+      | ^^^^^^^^^^^^^^^^
+>  70 |             type="password"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  71 |             placeholder="Password"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  72 |             required
+      | ^^^^^^^^^^^^^^^^^^^^
+>  73 |             value={password}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  74 |             onChange={(e) => setPassword(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  75 |             className={inputClass}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  76 |           />
+      | ^^^^^^^^^^^^
+>  77 |           {error && (
+      | ^^^^^^^^^^^^^^^^^^^^^
+>  78 |             <p role="alert" className="text-sm text-red-600 dark:text-red-400">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  79 |               {error}
+      | ^^^^^^^^^^^^^^^^^^^^^
+>  80 |             </p>
+      | ^^^^^^^^^^^^^^^^
+>  81 |           )}
+      | ^^^^^^^^^^^^
+>  82 |           <button
+      | ^^^^^^^^^^^^^^^^^
+>  83 |             type="submit"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  84 |             disabled={loading}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  85 |             className="w-full rounded-lg bg-neutral-900 px-4 py-2 text-sm font-medium text-white hover:bg-neutral-700 disabled:cursor-not-allowed disabled:opacity-50 transition-colors dar...
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  86 |           >
+      | ^^^^^^^^^^^
+>  87 |             {loading ? "Please wait…" : isRegister ? "Create account" : "Sign in"}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  88 |           </button>
+      | ^^^^^^^^^^^^^^^^^^^
+>  89 |         </form>
+      | ^^^^^^^^^^^^^^^
+>  90 |         <p className="mt-4 text-center text-sm text-neutral-500 dark:text-neutral-400">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  91 |           {isRegister ? (
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  92 |             <>
+      | ^^^^^^^^^^^^^^
+>  93 |               Already have an account?{" "}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  94 |               <a href="?mode=login" className="text-neutral-900 underline dark:text-neutral-200">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  95 |                 Sign in
+      | ^^^^^^^^^^^^^^^^^^^^^^^
+>  96 |               </a>
+      | ^^^^^^^^^^^^^^^^^^
+>  97 |             </>
+      | ^^^^^^^^^^^^^^^
+>  98 |           ) : (
+      | ^^^^^^^^^^^^^^^
+>  99 |             <>
+      | ^^^^^^^^^^^^^^
+> 100 |               No account?{" "}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 101 |               <a href="?mode=register" className="text-neutral-900 underline dark:text-neutral-200">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 102 |                 Create one
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 103 |               </a>
+      | ^^^^^^^^^^^^^^^^^^
+> 104 |             </>
+      | ^^^^^^^^^^^^^^^
+> 105 |           )}
+      | ^^^^^^^^^^^^
+> 106 |         </p>
+      | ^^^^^^^^^^^^
+> 107 |       </div>
+      | ^^^^^^^^^^^^
+> 108 |     </div>
+      | ^^^^^^^^^^
+> 109 |   );
+      | ^^^^
+  110 | }
+  111 |
+  112 | export default async function AuthenticatePage({
+
+Parsing ecmascript source code failed @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[   64714ms] [ERROR] ./app/authenticate/page.tsx:44:3
+Return statement is not allowed here
+   42 |     "w-full rounded-lg border border-neutral-200 bg-white px-3 py-2 text-sm text-neutral-900 placeholder:text-neutral-400 focus:border-neutral-400 focus:outline-none dark:border-neutral-7...
+   43 |
+>  44 |   return (
+      |   ^^^^^^^
+>  45 |     <div className="min-h-screen flex items-center justify-center bg-neutral-50 dark:bg-neutral-950">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  46 |       <div className="w-full max-w-sm rounded-xl border border-neutral-200 bg-white p-8 shadow-sm dark:border-neutral-800 dark:bg-neutral-900">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  47 |         <h1 className="mb-6 text-xl font-semibold text-neutral-900 dark:text-neutral-100">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  48 |           {isRegister ? "Create account" : "Sign in"}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  49 |         </h1>
+      | ^^^^^^^^^^^^^
+>  50 |         <form onSubmit={handleSubmit} className="space-y-4">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  51 |           {isRegister && (
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  52 |             <input
+      | ^^^^^^^^^^^^^^^^^^
+>  53 |               type="text"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  54 |               placeholder="Name"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  55 |               required
+      | ^^^^^^^^^^^^^^^^^^^^^^
+>  56 |               value={name}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  57 |               onChange={(e) => setName(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  58 |               className={inputClass}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  59 |             />
+      | ^^^^^^^^^^^^^^
+>  60 |           )}
+      | ^^^^^^^^^^^^
+>  61 |           <input
+      | ^^^^^^^^^^^^^^^^
+>  62 |             type="email"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^
+>  63 |             placeholder="Email"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  64 |             required
+      | ^^^^^^^^^^^^^^^^^^^^
+>  65 |             value={email}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  66 |             onChange={(e) => setEmail(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  67 |             className={inputClass}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  68 |           />
+      | ^^^^^^^^^^^^
+>  69 |           <input
+      | ^^^^^^^^^^^^^^^^
+>  70 |             type="password"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  71 |             placeholder="Password"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  72 |             required
+      | ^^^^^^^^^^^^^^^^^^^^
+>  73 |             value={password}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  74 |             onChange={(e) => setPassword(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  75 |             className={inputClass}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  76 |           />
+      | ^^^^^^^^^^^^
+>  77 |           {error && (
+      | ^^^^^^^^^^^^^^^^^^^^^
+>  78 |             <p role="alert" className="text-sm text-red-600 dark:text-red-400">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  79 |               {error}
+      | ^^^^^^^^^^^^^^^^^^^^^
+>  80 |             </p>
+      | ^^^^^^^^^^^^^^^^
+>  81 |           )}
+      | ^^^^^^^^^^^^
+>  82 |           <button
+      | ^^^^^^^^^^^^^^^^^
+>  83 |             type="submit"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  84 |             disabled={loading}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  85 |             className="w-full rounded-lg bg-neutral-900 px-4 py-2 text-sm font-medium text-white hover:bg-neutral-700 disabled:cursor-not-allowed disabled:opacity-50 transition-colors dar...
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  86 |           >
+      | ^^^^^^^^^^^
+>  87 |             {loading ? "Please wait…" : isRegister ? "Create account" : "Sign in"}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  88 |           </button>
+      | ^^^^^^^^^^^^^^^^^^^
+>  89 |         </form>
+      | ^^^^^^^^^^^^^^^
+>  90 |         <p className="mt-4 text-center text-sm text-neutral-500 dark:text-neutral-400">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  91 |           {isRegister ? (
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  92 |             <>
+      | ^^^^^^^^^^^^^^
+>  93 |               Already have an account?{" "}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  94 |               <a href="?mode=login" className="text-neutral-900 underline dark:text-neutral-200">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  95 |                 Sign in
+      | ^^^^^^^^^^^^^^^^^^^^^^^
+>  96 |               </a>
+      | ^^^^^^^^^^^^^^^^^^
+>  97 |             </>
+      | ^^^^^^^^^^^^^^^
+>  98 |           ) : (
+      | ^^^^^^^^^^^^^^^
+>  99 |             <>
+      | ^^^^^^^^^^^^^^
+> 100 |               No account?{" "}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 101 |               <a href="?mode=register" className="text-neutral-900 underline dark:text-neutral-200">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 102 |                 Create one
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 103 |               </a>
+      | ^^^^^^^^^^^^^^^^^^
+> 104 |             </>
+      | ^^^^^^^^^^^^^^^
+> 105 |           )}
+      | ^^^^^^^^^^^^
+> 106 |         </p>
+      | ^^^^^^^^^^^^
+> 107 |       </div>
+      | ^^^^^^^^^^^^
+> 108 |     </div>
+      | ^^^^^^^^^^
+> 109 |   );
+      | ^^^^
+  110 | }
+  111 |
+  112 | export default async function AuthenticatePage({
+
+Parsing ecmascript source code failed @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[   66486ms] [ERROR] ./app/authenticate/page.tsx:44:3
+Return statement is not allowed here
+   42 |     "w-full rounded-lg border border-neutral-200 bg-white px-3 py-2 text-sm text-neutral-900 placeholder:text-neutral-400 focus:border-neutral-400 focus:outline-none dark:border-neutral-7...
+   43 |
+>  44 |   return (
+      |   ^^^^^^^
+>  45 |     <div className="min-h-screen flex items-center justify-center bg-neutral-50 dark:bg-neutral-950">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  46 |       <div className="w-full max-w-sm rounded-xl border border-neutral-200 bg-white p-8 shadow-sm dark:border-neutral-800 dark:bg-neutral-900">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  47 |         <h1 className="mb-6 text-xl font-semibold text-neutral-900 dark:text-neutral-100">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  48 |           {isRegister ? "Create account" : "Sign in"}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  49 |         </h1>
+      | ^^^^^^^^^^^^^
+>  50 |         <form onSubmit={handleSubmit} className="space-y-4">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  51 |           {isRegister && (
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  52 |             <input
+      | ^^^^^^^^^^^^^^^^^^
+>  53 |               type="text"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  54 |               placeholder="Name"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  55 |               required
+      | ^^^^^^^^^^^^^^^^^^^^^^
+>  56 |               value={name}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  57 |               onChange={(e) => setName(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  58 |               className={inputClass}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  59 |             />
+      | ^^^^^^^^^^^^^^
+>  60 |           )}
+      | ^^^^^^^^^^^^
+>  61 |           <input
+      | ^^^^^^^^^^^^^^^^
+>  62 |             type="email"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^
+>  63 |             placeholder="Email"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  64 |             required
+      | ^^^^^^^^^^^^^^^^^^^^
+>  65 |             value={email}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  66 |             onChange={(e) => setEmail(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  67 |             className={inputClass}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  68 |           />
+      | ^^^^^^^^^^^^
+>  69 |           <input
+      | ^^^^^^^^^^^^^^^^
+>  70 |             type="password"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  71 |             placeholder="Password"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  72 |             required
+      | ^^^^^^^^^^^^^^^^^^^^
+>  73 |             value={password}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  74 |             onChange={(e) => setPassword(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  75 |             className={inputClass}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  76 |           />
+      | ^^^^^^^^^^^^
+>  77 |           {error && (
+      | ^^^^^^^^^^^^^^^^^^^^^
+>  78 |             <p role="alert" className="text-sm text-red-600 dark:text-red-400">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  79 |               {error}
+      | ^^^^^^^^^^^^^^^^^^^^^
+>  80 |             </p>
+      | ^^^^^^^^^^^^^^^^
+>  81 |           )}
+      | ^^^^^^^^^^^^
+>  82 |           <button
+      | ^^^^^^^^^^^^^^^^^
+>  83 |             type="submit"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  84 |             disabled={loading}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  85 |             className="w-full rounded-lg bg-neutral-900 px-4 py-2 text-sm font-medium text-white hover:bg-neutral-700 disabled:cursor-not-allowed disabled:opacity-50 transition-colors dar...
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  86 |           >
+      | ^^^^^^^^^^^
+>  87 |             {loading ? "Please wait…" : isRegister ? "Create account" : "Sign in"}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  88 |           </button>
+      | ^^^^^^^^^^^^^^^^^^^
+>  89 |         </form>
+      | ^^^^^^^^^^^^^^^
+>  90 |         <p className="mt-4 text-center text-sm text-neutral-500 dark:text-neutral-400">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  91 |           {isRegister ? (
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  92 |             <>
+      | ^^^^^^^^^^^^^^
+>  93 |               Already have an account?{" "}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  94 |               <a href="?mode=login" className="text-neutral-900 underline dark:text-neutral-200">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  95 |                 Sign in
+      | ^^^^^^^^^^^^^^^^^^^^^^^
+>  96 |               </a>
+      | ^^^^^^^^^^^^^^^^^^
+>  97 |             </>
+      | ^^^^^^^^^^^^^^^
+>  98 |           ) : (
+      | ^^^^^^^^^^^^^^^
+>  99 |             <>
+      | ^^^^^^^^^^^^^^
+> 100 |               No account?{" "}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 101 |               <a href="?mode=register" className="text-neutral-900 underline dark:text-neutral-200">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 102 |                 Create one
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 103 |               </a>
+      | ^^^^^^^^^^^^^^^^^^
+> 104 |             </>
+      | ^^^^^^^^^^^^^^^
+> 105 |           )}
+      | ^^^^^^^^^^^^
+> 106 |         </p>
+      | ^^^^^^^^^^^^
+> 107 |       </div>
+      | ^^^^^^^^^^^^
+> 108 |     </div>
+      | ^^^^^^^^^^
+> 109 |   );
+      | ^^^^
+  110 | }
+  111 |
+  112 | export default async function AuthenticatePage({
+
+Parsing ecmascript source code failed @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[   66487ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/dashboard?_rsc=hhgnj:0
+[   66678ms] [ERROR] ./app/authenticate/page.tsx:44:3
+Return statement is not allowed here
+   42 |     "w-full rounded-lg border border-neutral-200 bg-white px-3 py-2 text-sm text-neutral-900 placeholder:text-neutral-400 focus:border-neutral-400 focus:outline-none dark:border-neutral-7...
+   43 |
+>  44 |   return (
+      |   ^^^^^^^
+>  45 |     <div className="min-h-screen flex items-center justify-center bg-neutral-50 dark:bg-neutral-950">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  46 |       <div className="w-full max-w-sm rounded-xl border border-neutral-200 bg-white p-8 shadow-sm dark:border-neutral-800 dark:bg-neutral-900">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  47 |         <h1 className="mb-6 text-xl font-semibold text-neutral-900 dark:text-neutral-100">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  48 |           {isRegister ? "Create account" : "Sign in"}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  49 |         </h1>
+      | ^^^^^^^^^^^^^
+>  50 |         <form onSubmit={handleSubmit} className="space-y-4">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  51 |           {isRegister && (
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  52 |             <input
+      | ^^^^^^^^^^^^^^^^^^
+>  53 |               type="text"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  54 |               placeholder="Name"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  55 |               required
+      | ^^^^^^^^^^^^^^^^^^^^^^
+>  56 |               value={name}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  57 |               onChange={(e) => setName(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  58 |               className={inputClass}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  59 |             />
+      | ^^^^^^^^^^^^^^
+>  60 |           )}
+      | ^^^^^^^^^^^^
+>  61 |           <input
+      | ^^^^^^^^^^^^^^^^
+>  62 |             type="email"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^
+>  63 |             placeholder="Email"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  64 |             required
+      | ^^^^^^^^^^^^^^^^^^^^
+>  65 |             value={email}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  66 |             onChange={(e) => setEmail(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  67 |             className={inputClass}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  68 |           />
+      | ^^^^^^^^^^^^
+>  69 |           <input
+      | ^^^^^^^^^^^^^^^^
+>  70 |             type="password"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  71 |             placeholder="Password"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  72 |             required
+      | ^^^^^^^^^^^^^^^^^^^^
+>  73 |             value={password}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  74 |             onChange={(e) => setPassword(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  75 |             className={inputClass}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  76 |           />
+      | ^^^^^^^^^^^^
+>  77 |           {error && (
+      | ^^^^^^^^^^^^^^^^^^^^^
+>  78 |             <p role="alert" className="text-sm text-red-600 dark:text-red-400">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  79 |               {error}
+      | ^^^^^^^^^^^^^^^^^^^^^
+>  80 |             </p>
+      | ^^^^^^^^^^^^^^^^
+>  81 |           )}
+      | ^^^^^^^^^^^^
+>  82 |           <button
+      | ^^^^^^^^^^^^^^^^^
+>  83 |             type="submit"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  84 |             disabled={loading}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  85 |             className="w-full rounded-lg bg-neutral-900 px-4 py-2 text-sm font-medium text-white hover:bg-neutral-700 disabled:cursor-not-allowed disabled:opacity-50 transition-colors dar...
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  86 |           >
+      | ^^^^^^^^^^^
+>  87 |             {loading ? "Please wait…" : isRegister ? "Create account" : "Sign in"}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  88 |           </button>
+      | ^^^^^^^^^^^^^^^^^^^
+>  89 |         </form>
+      | ^^^^^^^^^^^^^^^
+>  90 |         <p className="mt-4 text-center text-sm text-neutral-500 dark:text-neutral-400">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  91 |           {isRegister ? (
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  92 |             <>
+      | ^^^^^^^^^^^^^^
+>  93 |               Already have an account?{" "}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  94 |               <a href="?mode=login" className="text-neutral-900 underline dark:text-neutral-200">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  95 |                 Sign in
+      | ^^^^^^^^^^^^^^^^^^^^^^^
+>  96 |               </a>
+      | ^^^^^^^^^^^^^^^^^^
+>  97 |             </>
+      | ^^^^^^^^^^^^^^^
+>  98 |           ) : (
+      | ^^^^^^^^^^^^^^^
+>  99 |             <>
+      | ^^^^^^^^^^^^^^
+> 100 |               No account?{" "}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 101 |               <a href="?mode=register" className="text-neutral-900 underline dark:text-neutral-200">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 102 |                 Create one
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 103 |               </a>
+      | ^^^^^^^^^^^^^^^^^^
+> 104 |             </>
+      | ^^^^^^^^^^^^^^^
+> 105 |           )}
+      | ^^^^^^^^^^^^
+> 106 |         </p>
+      | ^^^^^^^^^^^^
+> 107 |       </div>
+      | ^^^^^^^^^^^^
+> 108 |     </div>
+      | ^^^^^^^^^^
+> 109 |   );
+      | ^^^^
+  110 | }
+  111 |
+  112 | export default async function AuthenticatePage({
+
+Parsing ecmascript source code failed @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[   66680ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/dashboard?_rsc=hhgnj:0
+[   66691ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/dashboard:0
+[   68312ms] Error: ./app/authenticate/page.tsx:44:3
+Return statement is not allowed here
+   42 |     "w-full rounded-lg border border-neutral-200 bg-white px-3 py-2 text-sm text-neutral-900 placeholder:text-neutral-400 focus:border-neutral-400 focus:outline-none dark:border-neutral-7...
+   43 |
+>  44 |   return (
+      |   ^^^^^^^
+>  45 |     <div className="min-h-screen flex items-center justify-center bg-neutral-50 dark:bg-neutral-950">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  46 |       <div className="w-full max-w-sm rounded-xl border border-neutral-200 bg-white p-8 shadow-sm dark:border-neutral-800 dark:bg-neutral-900">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  47 |         <h1 className="mb-6 text-xl font-semibold text-neutral-900 dark:text-neutral-100">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  48 |           {isRegister ? "Create account" : "Sign in"}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  49 |         </h1>
+      | ^^^^^^^^^^^^^
+>  50 |         <form onSubmit={handleSubmit} className="space-y-4">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  51 |           {isRegister && (
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  52 |             <input
+      | ^^^^^^^^^^^^^^^^^^
+>  53 |               type="text"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  54 |               placeholder="Name"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  55 |               required
+      | ^^^^^^^^^^^^^^^^^^^^^^
+>  56 |               value={name}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  57 |               onChange={(e) => setName(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  58 |               className={inputClass}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  59 |             />
+      | ^^^^^^^^^^^^^^
+>  60 |           )}
+      | ^^^^^^^^^^^^
+>  61 |           <input
+      | ^^^^^^^^^^^^^^^^
+>  62 |             type="email"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^
+>  63 |             placeholder="Email"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  64 |             required
+      | ^^^^^^^^^^^^^^^^^^^^
+>  65 |             value={email}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  66 |             onChange={(e) => setEmail(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  67 |             className={inputClass}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  68 |           />
+      | ^^^^^^^^^^^^
+>  69 |           <input
+      | ^^^^^^^^^^^^^^^^
+>  70 |             type="password"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  71 |             placeholder="Password"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  72 |             required
+      | ^^^^^^^^^^^^^^^^^^^^
+>  73 |             value={password}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  74 |             onChange={(e) => setPassword(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  75 |             className={inputClass}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  76 |           />
+      | ^^^^^^^^^^^^
+>  77 |           {error && (
+      | ^^^^^^^^^^^^^^^^^^^^^
+>  78 |             <p role="alert" className="text-sm text-red-600 dark:text-red-400">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  79 |               {error}
+      | ^^^^^^^^^^^^^^^^^^^^^
+>  80 |             </p>
+      | ^^^^^^^^^^^^^^^^
+>  81 |           )}
+      | ^^^^^^^^^^^^
+>  82 |           <button
+      | ^^^^^^^^^^^^^^^^^
+>  83 |             type="submit"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  84 |             disabled={loading}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  85 |             className="w-full rounded-lg bg-neutral-900 px-4 py-2 text-sm font-medium text-white hover:bg-neutral-700 disabled:cursor-not-allowed disabled:opacity-50 transition-colors dar...
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  86 |           >
+      | ^^^^^^^^^^^
+>  87 |             {loading ? "Please wait…" : isRegister ? "Create account" : "Sign in"}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  88 |           </button>
+      | ^^^^^^^^^^^^^^^^^^^
+>  89 |         </form>
+      | ^^^^^^^^^^^^^^^
+>  90 |         <p className="mt-4 text-center text-sm text-neutral-500 dark:text-neutral-400">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  91 |           {isRegister ? (
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  92 |             <>
+      | ^^^^^^^^^^^^^^
+>  93 |               Already have an account?{" "}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  94 |               <a href="?mode=login" className="text-neutral-900 underline dark:text-neutral-200">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  95 |                 Sign in
+      | ^^^^^^^^^^^^^^^^^^^^^^^
+>  96 |               </a>
+      | ^^^^^^^^^^^^^^^^^^
+>  97 |             </>
+      | ^^^^^^^^^^^^^^^
+>  98 |           ) : (
+      | ^^^^^^^^^^^^^^^
+>  99 |             <>
+      | ^^^^^^^^^^^^^^
+> 100 |               No account?{" "}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 101 |               <a href="?mode=register" className="text-neutral-900 underline dark:text-neutral-200">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 102 |                 Create one
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 103 |               </a>
+      | ^^^^^^^^^^^^^^^^^^
+> 104 |             </>
+      | ^^^^^^^^^^^^^^^
+> 105 |           )}
+      | ^^^^^^^^^^^^
+> 106 |         </p>
+      | ^^^^^^^^^^^^
+> 107 |       </div>
+      | ^^^^^^^^^^^^
+> 108 |     </div>
+      | ^^^^^^^^^^
+> 109 |   );
+      | ^^^^
+  110 | }
+  111 |
+  112 | export default async function AuthenticatePage({
+
+Parsing ecmascript source code failed
+
+
+    at <unknown> (Error: ./app/authenticate/page.tsx:44:3)
+    at getCompilationErrors (file://C:\Users\cesar.h.torres\Documents\claude\node_modules\next\dist\server\dev\hot-reloader-turbopack.js:1189:63)
+    at getCompilationError (file://C:\Users\cesar.h.torres\Documents\claude\node_modules\next\dist\server\lib\dev-bundler-service.js:44:55)
+    at getCompilationError (file://C:\Users\cesar.h.torres\Documents\claude\node_modules\next\dist\server\dev\next-dev-server.js:719:42)
+    at findPageComponents (file://C:\Users\cesar.h.torres\Documents\claude\node_modules\next\dist\server\dev\next-dev-server.js:689:43)
+    at renderErrorToResponseImpl (file://C:\Users\cesar.h.torres\Documents\claude\node_modules\next\dist\server\base-server.js:1745:37)
+    at processTicksAndRejections
+[   68386ms] [ERROR] ./app/authenticate/page.tsx:44:3
+Return statement is not allowed here
+   42 |     "w-full rounded-lg border border-neutral-200 bg-white px-3 py-2 text-sm text-neutral-900 placeholder:text-neutral-400 focus:border-neutral-400 focus:outline-none dark:border-neutral-7...
+   43 |
+>  44 |   return (
+      |   ^^^^^^^
+>  45 |     <div className="min-h-screen flex items-center justify-center bg-neutral-50 dark:bg-neutral-950">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  46 |       <div className="w-full max-w-sm rounded-xl border border-neutral-200 bg-white p-8 shadow-sm dark:border-neutral-800 dark:bg-neutral-900">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  47 |         <h1 className="mb-6 text-xl font-semibold text-neutral-900 dark:text-neutral-100">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  48 |           {isRegister ? "Create account" : "Sign in"}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  49 |         </h1>
+      | ^^^^^^^^^^^^^
+>  50 |         <form onSubmit={handleSubmit} className="space-y-4">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  51 |           {isRegister && (
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  52 |             <input
+      | ^^^^^^^^^^^^^^^^^^
+>  53 |               type="text"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  54 |               placeholder="Name"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  55 |               required
+      | ^^^^^^^^^^^^^^^^^^^^^^
+>  56 |               value={name}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  57 |               onChange={(e) => setName(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  58 |               className={inputClass}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  59 |             />
+      | ^^^^^^^^^^^^^^
+>  60 |           )}
+      | ^^^^^^^^^^^^
+>  61 |           <input
+      | ^^^^^^^^^^^^^^^^
+>  62 |             type="email"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^
+>  63 |             placeholder="Email"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  64 |             required
+      | ^^^^^^^^^^^^^^^^^^^^
+>  65 |             value={email}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  66 |             onChange={(e) => setEmail(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  67 |             className={inputClass}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  68 |           />
+      | ^^^^^^^^^^^^
+>  69 |           <input
+      | ^^^^^^^^^^^^^^^^
+>  70 |             type="password"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  71 |             placeholder="Password"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  72 |             required
+      | ^^^^^^^^^^^^^^^^^^^^
+>  73 |             value={password}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  74 |             onChange={(e) => setPassword(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  75 |             className={inputClass}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  76 |           />
+      | ^^^^^^^^^^^^
+>  77 |           {error && (
+      | ^^^^^^^^^^^^^^^^^^^^^
+>  78 |             <p role="alert" className="text-sm text-red-600 dark:text-red-400">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  79 |               {error}
+      | ^^^^^^^^^^^^^^^^^^^^^
+>  80 |             </p>
+      | ^^^^^^^^^^^^^^^^
+>  81 |           )}
+      | ^^^^^^^^^^^^
+>  82 |           <button
+      | ^^^^^^^^^^^^^^^^^
+>  83 |             type="submit"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  84 |             disabled={loading}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  85 |             className="w-full rounded-lg bg-neutral-900 px-4 py-2 text-sm font-medium text-white hover:bg-neutral-700 disabled:cursor-not-allowed disabled:opacity-50 transition-colors dar...
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  86 |           >
+      | ^^^^^^^^^^^
+>  87 |             {loading ? "Please wait…" : isRegister ? "Create account" : "Sign in"}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  88 |           </button>
+      | ^^^^^^^^^^^^^^^^^^^
+>  89 |         </form>
+      | ^^^^^^^^^^^^^^^
+>  90 |         <p className="mt-4 text-center text-sm text-neutral-500 dark:text-neutral-400">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  91 |           {isRegister ? (
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  92 |             <>
+      | ^^^^^^^^^^^^^^
+>  93 |               Already have an account?{" "}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  94 |               <a href="?mode=login" className="text-neutral-900 underline dark:text-neutral-200">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  95 |                 Sign in
+      | ^^^^^^^^^^^^^^^^^^^^^^^
+>  96 |               </a>
+      | ^^^^^^^^^^^^^^^^^^
+>  97 |             </>
+      | ^^^^^^^^^^^^^^^
+>  98 |           ) : (
+      | ^^^^^^^^^^^^^^^
+>  99 |             <>
+      | ^^^^^^^^^^^^^^
+> 100 |               No account?{" "}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 101 |               <a href="?mode=register" className="text-neutral-900 underline dark:text-neutral-200">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 102 |                 Create one
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 103 |               </a>
+      | ^^^^^^^^^^^^^^^^^^
+> 104 |             </>
+      | ^^^^^^^^^^^^^^^
+> 105 |           )}
+      | ^^^^^^^^^^^^
+> 106 |         </p>
+      | ^^^^^^^^^^^^
+> 107 |       </div>
+      | ^^^^^^^^^^^^
+> 108 |     </div>
+      | ^^^^^^^^^^
+> 109 |   );
+      | ^^^^
+  110 | }
+  111 |
+  112 | export default async function AuthenticatePage({
+
+Parsing ecmascript source code failed @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945
+[   68503ms] [ERROR] ./app/authenticate/page.tsx:44:3
+Return statement is not allowed here
+   42 |     "w-full rounded-lg border border-neutral-200 bg-white px-3 py-2 text-sm text-neutral-900 placeholder:text-neutral-400 focus:border-neutral-400 focus:outline-none dark:border-neutral-7...
+   43 |
+>  44 |   return (
+      |   ^^^^^^^
+>  45 |     <div className="min-h-screen flex items-center justify-center bg-neutral-50 dark:bg-neutral-950">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  46 |       <div className="w-full max-w-sm rounded-xl border border-neutral-200 bg-white p-8 shadow-sm dark:border-neutral-800 dark:bg-neutral-900">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  47 |         <h1 className="mb-6 text-xl font-semibold text-neutral-900 dark:text-neutral-100">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  48 |           {isRegister ? "Create account" : "Sign in"}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  49 |         </h1>
+      | ^^^^^^^^^^^^^
+>  50 |         <form onSubmit={handleSubmit} className="space-y-4">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  51 |           {isRegister && (
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  52 |             <input
+      | ^^^^^^^^^^^^^^^^^^
+>  53 |               type="text"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  54 |               placeholder="Name"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  55 |               required
+      | ^^^^^^^^^^^^^^^^^^^^^^
+>  56 |               value={name}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  57 |               onChange={(e) => setName(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  58 |               className={inputClass}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  59 |             />
+      | ^^^^^^^^^^^^^^
+>  60 |           )}
+      | ^^^^^^^^^^^^
+>  61 |           <input
+      | ^^^^^^^^^^^^^^^^
+>  62 |             type="email"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^
+>  63 |             placeholder="Email"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  64 |             required
+      | ^^^^^^^^^^^^^^^^^^^^
+>  65 |             value={email}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  66 |             onChange={(e) => setEmail(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  67 |             className={inputClass}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  68 |           />
+      | ^^^^^^^^^^^^
+>  69 |           <input
+      | ^^^^^^^^^^^^^^^^
+>  70 |             type="password"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  71 |             placeholder="Password"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  72 |             required
+      | ^^^^^^^^^^^^^^^^^^^^
+>  73 |             value={password}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  74 |             onChange={(e) => setPassword(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  75 |             className={inputClass}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  76 |           />
+      | ^^^^^^^^^^^^
+>  77 |           {error && (
+      | ^^^^^^^^^^^^^^^^^^^^^
+>  78 |             <p role="alert" className="text-sm text-red-600 dark:text-red-400">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  79 |               {error}
+      | ^^^^^^^^^^^^^^^^^^^^^
+>  80 |             </p>
+      | ^^^^^^^^^^^^^^^^
+>  81 |           )}
+      | ^^^^^^^^^^^^
+>  82 |           <button
+      | ^^^^^^^^^^^^^^^^^
+>  83 |             type="submit"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  84 |             disabled={loading}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  85 |             className="w-full rounded-lg bg-neutral-900 px-4 py-2 text-sm font-medium text-white hover:bg-neutral-700 disabled:cursor-not-allowed disabled:opacity-50 transition-colors dar...
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  86 |           >
+      | ^^^^^^^^^^^
+>  87 |             {loading ? "Please wait…" : isRegister ? "Create account" : "Sign in"}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  88 |           </button>
+      | ^^^^^^^^^^^^^^^^^^^
+>  89 |         </form>
+      | ^^^^^^^^^^^^^^^
+>  90 |         <p className="mt-4 text-center text-sm text-neutral-500 dark:text-neutral-400">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  91 |           {isRegister ? (
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^
+>  92 |             <>
+      | ^^^^^^^^^^^^^^
+>  93 |               Already have an account?{" "}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  94 |               <a href="?mode=login" className="text-neutral-900 underline dark:text-neutral-200">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  95 |                 Sign in
+      | ^^^^^^^^^^^^^^^^^^^^^^^
+>  96 |               </a>
+      | ^^^^^^^^^^^^^^^^^^
+>  97 |             </>
+      | ^^^^^^^^^^^^^^^
+>  98 |           ) : (
+      | ^^^^^^^^^^^^^^^
+>  99 |             <>
+      | ^^^^^^^^^^^^^^
+> 100 |               No account?{" "}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 101 |               <a href="?mode=register" className="text-neutral-900 underline dark:text-neutral-200">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 102 |                 Create one
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 103 |               </a>
+      | ^^^^^^^^^^^^^^^^^^
+> 104 |             </>
+      | ^^^^^^^^^^^^^^^
+> 105 |           )}
+      | ^^^^^^^^^^^^
+> 106 |         </p>
+      | ^^^^^^^^^^^^
+> 107 |       </div>
+      | ^^^^^^^^^^^^
+> 108 |     </div>
+      | ^^^^^^^^^^
+> 109 |   );
+      | ^^^^
+  110 | }
+  111 |
+  112 | export default async function AuthenticatePage({
+
+Parsing ecmascript source code failed @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945
+[   68598ms] [ERROR] ./app/authenticate/page.tsx:1:1
+Module not found: Can't resolve './AuthForm'
+> 1 | import AuthForm from "./AuthForm";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 |
+  3 | export default async function AuthenticatePage({
+  4 |   searchParams,
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945
